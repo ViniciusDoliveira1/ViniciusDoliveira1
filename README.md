@@ -36,6 +36,21 @@ Hoje ele é um **web app no iPhone**, com login seguro, briefing de notícias, n
 
 ---
 
+### 🏢 Projetos na Conceito Imobiliária
+
+Ferramentas internas que eu desenvolvo para a imobiliária, do primeiro contato com o cliente até o pós-venda e o RH.
+
+| Projeto | Para quê | Tecnologias |
+|---|---|---|
+| 📲 **Naty Conceito** · disparador | Envia a cadência de mensagens aos clientes no WhatsApp, com limites por dia, lista de espera e parada quando o cliente pede | Node.js · Baileys · painel web |
+| 🤖 **Naty IA** | Conversas com IA no atendimento: sugere a próxima mensagem e organiza os contatos em lotes | JavaScript · IA (Gemini) · Supabase |
+| 🧑‍💼 **ConceitoBrasil RH** · V1.6 | Admissão do corretor: ficha online, documentos, contratos, distrato em 2 etapas, indicadores e gráficos por loja | JavaScript · Vercel · criptografia AES-GCM |
+| 🤝 **CRM Conceito** · pós-venda | Acompanhamento de clientes e corretores pela diretoria e gerentes | JavaScript · Supabase · Vercel |
+
+<sub>Os códigos são privados porque trabalham com dados da empresa. Todos os testes usam dados fictícios. Posso mostrar uma demonstração em uma conversa.</sub>
+
+---
+
 ### 🧭 No que estou trabalhando agora
 - **Automação de prospecção**: ideias e pilotos de cadência de mensagens e triagem de contatos, por canais oficiais e respeitando a LGPD
 - **Conteúdo**: um canal de vídeo-ensaios sobre cultura da internet e tecnologia
