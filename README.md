@@ -12,12 +12,24 @@ Meu foco é unir **tecnologia, dados e IA** com a área comercial: automação, 
 ### 🚀 Projeto em destaque: Centro de Comando
 
 Um **painel pessoal privado** que reúne tudo o que eu construo e penso: projetos, ideias, notas e documentos, ligados num **mapa 3D** que se **atualiza sozinho** todos os dias a partir do Gmail, Google Drive, Agenda e Notion.
-Hoje ele é um **web app no iPhone**, com login seguro, briefing de notícias, notificações e um **assistente por voz (Alpha 5)** no site, na Siri e no Telegram.
+Hoje ele é um **web app no iPhone**, com login seguro, briefing de notícias, notificações, um **assistente por voz (Alpha 5)** no site, na Siri e no Telegram, e um **app no smartwatch**.
 
-**Tecnologias:** Python · JavaScript · three.js (3D) · Node.js · Vercel (serverless) · Supabase (PostgreSQL) · Web Push · Telegram Bot API · IA (Gemini)
+**Tecnologias:** Python · JavaScript · three.js (3D) · Node.js · Vercel (serverless) · Supabase (PostgreSQL) · Web Push · Telegram Bot API · IA (Gemini) · Kotlin (Wear OS) · Google Apps Script
 
 | Versão | O que entrou |
 |---|---|
+| **v1.24** 💸 | Alpha 5 cuida do meu dinheiro: "gastei 30 de lanche no Pix" vira lançamento, total do mês e quanto ainda cabe no orçamento |
+| **v1.23** 📱 | Controle do relógio pelo iPhone: bateria, passos da semana e o que aparece no mostrador; app encolhido de 22 MB para 5 MB |
+| **v1.22** ❤️ | Saúde no pulso (passos, calorias e batimentos) e relógio que funciona sem internet |
+| **v1.21** 🎵 | Capa do álbum e mostrador próprio no relógio |
+| **v1.20** 🔠 | Relógio configurado pelo site e letras maiores no pulso |
+| **v1.19** 🔗 | O relógio conversa com o Centro de Comando |
+| **v1.18** ✅ | **Central no Pulso** instalada no Galaxy Watch, com bateria e som nos ajustes |
+| **v1.17** ⌚ | Projeto **Central no Pulso**: o Centro de Comando num smartwatch, pensado primeiro para gastar pouca bateria |
+| **v1.16** ⚙️ | Rotina diária automática pelo Google, sem gastar créditos de IA |
+| **v1.15** 📰 | Briefing de notícias que se monta sozinho, sem gastar créditos de IA |
+| **v1.14** 📲 | Widgets na Tela de Início do iPhone e frase do dia do Alpha 5 |
+| **v1.13** 🧭 | Área **Minha vida**: metas, rotina, agenda e dinheiro, num menu só |
 | **v1.12** 🎶 | Músicas do dia, assistente que conversa de verdade, segurança reforçada e briefing 2 vezes ao dia |
 | **v1.11** 🤖 | Assistente pessoal **Alpha 5 no Telegram**: texto ou áudio, com IA (Gemini) e a mesma base de dados |
 | **v1.10** 🎵 | Música do dia escolhida a partir do meu gosto no Spotify |
