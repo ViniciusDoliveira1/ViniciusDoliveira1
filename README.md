@@ -1,11 +1,19 @@
 ## Olá, eu sou o Vinicius 👋
 
-Trabalho com **Tecnologia da Informação no mercado imobiliário** (segmento Minha Casa Minha Vida, em Fortaleza) e estou na reta final de **Análise e Desenvolvimento de Sistemas**.
+Trabalho com **Tecnologia da Informação no mercado imobiliário** (segmento Minha Casa Minha Vida, em Fortaleza) e sou **Tecnólogo em Análise e Desenvolvimento de Sistemas** pela Unifametro (formado em dezembro de 2026 🎓).
 Meu foco é unir **tecnologia, dados e IA** com a área comercial: automação, prospecção e ferramentas que geram resultado real.
 
 - 👀 Aberto a oportunidades como **desenvolvedor júnior** e projetos de **automação e IA**
 - 🌱 Estudando: **JavaScript, Java, C#, Python, banco de dados e IA**
 - 📫 Contato: viniciusoliveiras314@gmail.com
+
+---
+
+### 🎓 Me formei!
+
+Em dezembro de 2026 concluí **Análise e Desenvolvimento de Sistemas** na Unifametro.
+Não foi um caminho fácil: boa parte da faculdade eu passei numa fábrica de confecção, carregando fardos pesados e subindo escadas o dia inteiro.
+Continuei, e hoje construo os sistemas que a equipe da Conceito Imobiliária usa todo dia. O começo difícil não decide onde você chega.
 
 ---
 
