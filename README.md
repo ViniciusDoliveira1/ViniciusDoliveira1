@@ -26,6 +26,13 @@ Hoje ele é um **web app no iPhone**, com login seguro, briefing de notícias, n
 
 | Versão | O que entrou |
 |---|---|
+| **v1.31** ✅ | Tela de pendências: "Já fiz" e "Não quero mais" com um toque, com histórico e opção de desfazer |
+| **v1.30** 💰 | Entradas por voz no Alpha 5 e quadro "entrou x saiu" do mês |
+| **v1.29** 🔐 | Tela de login nova: mostrar senha, aviso de Caps Lock e mensagens de erro claras |
+| **v1.28** ✨ | Animações leves em todo o sistema, que respeitam o "Reduzir movimento" do iPhone |
+| **v1.27** 🧹 | O robô mostra só o que pede atenção; os ajustes foram para o menu |
+| **v1.26** 📱 | Tela inicial com "Bom dia" e um bloco "Hoje": agenda, lembretes e alertas |
+| **v1.25** 📰 | Briefing às 5h30 e manchetes novas de 3 em 3 horas, com IA só uma vez por dia |
 | **v1.24** 💸 | Alpha 5 cuida do meu dinheiro: "gastei 30 de lanche no Pix" vira lançamento, total do mês e quanto ainda cabe no orçamento |
 | **v1.23** 📱 | Controle do relógio pelo iPhone: bateria, passos da semana e o que aparece no mostrador; app encolhido de 22 MB para 5 MB |
 | **v1.22** ❤️ | Saúde no pulso (passos, calorias e batimentos) e relógio que funciona sem internet |
