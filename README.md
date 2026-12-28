@@ -22,10 +22,29 @@ Continuei, e hoje construo os sistemas que a equipe da Conceito Imobiliária usa
 Um **painel pessoal privado** que reúne tudo o que eu construo e penso: projetos, ideias, notas e documentos, ligados num **mapa 3D** que se **atualiza sozinho** todos os dias a partir do Gmail, Google Drive, Agenda e Notion.
 Hoje ele é um **web app no iPhone**, com login seguro, briefing de notícias, notificações, um **assistente por voz (Alpha 5)** no site, na Siri e no Telegram, e um **app no smartwatch**.
 
-**Tecnologias:** Python · JavaScript · three.js (3D) · Node.js · Vercel (serverless) · Supabase (PostgreSQL) · Web Push · Telegram Bot API · IA (Gemini) · Kotlin (Wear OS) · Google Apps Script
+**Tecnologias:** Python · JavaScript · three.js (3D) · Node.js · Vercel (serverless) · Supabase (PostgreSQL) · Web Push · Telegram Bot API · Spotify API · IA (Gemini) · Kotlin (Wear OS) · Google Apps Script
+
+Em 25/12 reorganizei as versões em eras (era.novidade.correção). A antiga v1.31 virou a v5.5.
 
 | Versão | O que entrou |
 |---|---|
+| **v5.22** 🌅 | Escolho o turno do hangar com um toque: automático, manhã, tarde ou noite |
+| **v5.21** 📂 | Os projetos da lista do nível abrem com um toque: descrição, ideias e notas |
+| **v5.20** 🔎 | Cartão "Para descobrir" na tela inicial com as playlists do dia |
+| **v5.19** 🎧 | Todo dia, 3 playlists no Telegram para descobrir músicas novas no meu gosto |
+| **v5.18** 🏖️ | Hangar do robô aberto para o mar, com céu, sol e lua que mudam com a hora do dia |
+| **v5.17** 🛎️ | Claude de plantão: confere de hora em hora o que mandei ao Alpha 5 e só age com meu ok |
+| **v5.16** 🎶 | Músicas do dia automáticas: o Spotify mostra o que mais ouço e a IA escolhe 7 |
+| **v5.15** 🅿️ | Botão que leva a câmera até as vagas dos próximos agentes de IA |
+| **v5.14** 🛠️ | Alpha 5 de corpo inteiro também no hangar 3D |
+| **v5.13** 🦾 | Alpha 5 de corpo inteiro, com animação própria para cada estado |
+| **v5.12** ✨ | Foto nova do Alpha 5 no widget do iPhone e na Frase do dia |
+| **v5.11** ✅ | Concluo projetos pelo app e o nível do robô sobe na hora |
+| **v5.10** 🤖 | Hangar com 4 vagas livres para os próximos robôs (agentes de IA) |
+| **v5.9** 💰 | Aba Dinheiro pronta para 2027: gasto ou entrada logo no topo e o mês com entrou, saiu e sobra |
+| **v5.8** 📱 | Visual novo em todas as abas no estilo "painel do hangar", ícone novo e widgets |
+| **v5.7** 🏭 | Robô gigante de metal redesenhado, com movimentos de peso, e hangar novo |
+| **v5.6** 🏅 | Selo de nível mostra o que falta para o próximo nível |
 | **v1.31** ✅ | Tela de pendências: "Já fiz" e "Não quero mais" com um toque, com histórico e opção de desfazer |
 | **v1.30** 💰 | Entradas por voz no Alpha 5 e quadro "entrou x saiu" do mês |
 | **v1.29** 🔐 | Tela de login nova: mostrar senha, aviso de Caps Lock e mensagens de erro claras |
