@@ -11,9 +11,9 @@ Construo sistemas web do início ao fim: tela, servidor, banco de dados e public
 
 ### 🚀 Projetos
 
-- **Centro de Comando**: meu painel pessoal no iPhone: mapa 3D, assistente por voz com IA, notificações e app no smartwatch.<br><sub>Node.js · Supabase</sub>
-- **Sistema de RH**: admissão de corretores: ficha online, documentos, contratos e indicadores por loja.<br><sub>Supabase · Vercel</sub>
-- **App do corretor**: recebe e distribui contatos de clientes (WhatsApp, Instagram e Messenger) no celular.<br><sub>Node.js · PostgreSQL</sub>
+- **Centro de Comando**: meu painel pessoal no iPhone: mapa 3D, assistente por voz com IA, notificações e app no smartwatch.
+- **Sistema de RH**: admissão de corretores: ficha online, documentos, contratos e indicadores por loja.
+- **App do corretor**: recebe e distribui contatos de clientes (WhatsApp, Instagram e Messenger) no celular.
 
 <sub>Os códigos são privados porque envolvem dados pessoais e de empresa. Posso mostrar uma demonstração em uma conversa.</sub>
 
